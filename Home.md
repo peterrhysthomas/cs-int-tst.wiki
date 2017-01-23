@@ -15,7 +15,7 @@ This wiki contains a simple case study of a settlement system detailed below. Yo
 
 # Analysis Document
 
-The settlement status is returned in a Swift message MT548.  This message contains a field 25D which will be mapped to a standard set of settlement status values, in the future status values from other CSDs (such as Crest) will also map to these values.
+The settlement status is returned in a Swift message MT548.  This message contains a field 25D which will be mapped to a standard set of settlement status values. In the future, other status codes from other sources will also map to these standard values.
 
 ### Standard Settlement Matching Status Values & Meanings
 Status | Description
