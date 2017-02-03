@@ -20,7 +20,7 @@ The settlement status is returned in a Swift message MT548.  This message contai
 ### Standard Settlement Matching Status Values & Meanings
 Status | Description
 -------|------------
-Sent|Default status when instruction has been sent but no status has been received
+Sent|Default value when instruction has been sent but no Swift MT548 has been received
 Acknowledged|An acknowledged status is received, this indicates that the instruction has been received by the receiver
 Unmatched| The settlement instruction has no matching counterparty instruction
 Matched| The settlement instruction has a matching counterparty instruction
