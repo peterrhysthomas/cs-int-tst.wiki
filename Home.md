@@ -31,7 +31,7 @@ Market Cancellation | The settlement instruction has been fully cancelled
 
 Swift Field 25D | Swift Description | Derived Status
 ----------------|-------------------|---------------
-IPR//CAND |Instruction has been cancelled | Market Cancellation
+IPRC//CAND |Instruction has been cancelled | Market Cancellation
 IPRC//CANP |Pending cancellation | No Change
 IPRC//CPRC |A cancellation request from your counterparty for this transaction is pending waiting for your cancellation request | No Change
 IPRC//PACK |Acknowledgment of the client instruction | If current status is Sent then Acknowledged else No Change
