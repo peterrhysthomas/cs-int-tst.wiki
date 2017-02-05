@@ -29,19 +29,19 @@ Market Cancellation | The settlement instruction has been fully cancelled
 
 ### Swift 25D Mappings
 
-Swift Field 25D | Swift Description | Derived Status
-----------------|-------------------|---------------
-IPRC//CAND |Instruction has been cancelled | Market Cancellation
-IPRC//CANP |Pending cancellation | No Change
-IPRC//CPRC |A cancellation request from your counterparty for this transaction is pending waiting for your cancellation request | No Change
-IPRC//PACK |Acknowledgment of the client instruction | If current status is Sent then Acknowledged else No Change
-IPRC//REJT |Instruction has been rejected for further processing | If current status is Sent then Acknowledged else No Change
-CPRC//CAND |Cancellation has been completed | Market Cancellation
-CPRC//CANP |Cancellation is pending | No Change
-CPRC//DEND |Cancellation will not be executed | No Change
-CPRC//REJT |Cancellation has been rejected for further processing | No Change
-INMH//MACH |Instruction has been matched internally by BP2S | Matched
-MTCH//MACH |Instruction has been matched by the CSD | Matched
-MTCH//NMAT |Instruction has not been matched | Unmatched
-SETT//PENF |Instruction is failing. Settlement at the instructed settlement date is not longer possible | No Change
-SETT//PEND |Instruction is pending. Settlement at the instructed settlement date is still possible | No Change
+Swift Field 25D |  Derived Status
+----------------|---------------
+IPRC//CAND | Market Cancellation
+IPRC//CANP | No Change
+IPRC//CPRC | No Change
+IPRC//PACK | If current status is Sent then Acknowledged else No Change
+IPRC//REJT | If current status is Sent then Acknowledged else No Change
+CPRC//CAND | Market Cancellation
+CPRC//CANP | No Change
+CPRC//DEND | No Change
+CPRC//REJT | No Change
+INMH//MACH | Matched
+MTCH//MACH | Matched
+MTCH//NMAT |Unmatched
+SETT//PENF | No Change
+SETT//PEND | No Change
